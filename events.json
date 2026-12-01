@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-11-30T08:40:22.037Z",
+  "updatedAt": "2026-12-01T02:32:34.874Z",
   "games": {
     "genshin": {
       "ok": true,
@@ -13,9 +13,9 @@
       "usedPrevious": false
     },
     "zzz": {
-      "ok": true,
+      "ok": false,
       "count": 1,
-      "usedPrevious": false
+      "usedPrevious": true
     },
     "wuwa": {
       "ok": true,
