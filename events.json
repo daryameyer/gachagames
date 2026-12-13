@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-13T04:39:46.313Z",
+  "updatedAt": "2026-12-13T21:55:35.174Z",
   "games": {
     "genshin": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "usedPrevious": false
     },
     "hsr": {
@@ -269,17 +269,6 @@
       "done": false,
       "source": "official",
       "url": "https://endfield.gryphline.com/ru-ru#calendar"
-    },
-    {
-      "id": "calendar:genshin:464",
-      "game": "genshin",
-      "title": "Разлив артерий земли",
-      "desc": "",
-      "start": "2026-12-06T20:00:00.000Z",
-      "end": "2026-12-13T19:59:59.000Z",
-      "done": false,
-      "source": "calendar",
-      "url": ""
     },
     {
       "id": "calendar:genshin:466",
