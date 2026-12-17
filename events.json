@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-16T21:13:09.547Z",
+  "updatedAt": "2026-12-17T06:05:45.288Z",
   "games": {
     "genshin": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "wuwa": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "usedPrevious": false
     },
     "endfield": {
@@ -269,17 +269,6 @@
       "done": false,
       "source": "official",
       "url": "https://endfield.gryphline.com/ru-ru#calendar"
-    },
-    {
-      "id": "activity:wuwa:6",
-      "game": "wuwa",
-      "title": "Wuthering Waves Event",
-      "desc": "",
-      "start": "2026-12-03T10:00:00.000Z",
-      "end": "2026-12-17T03:59:59.000Z",
-      "done": false,
-      "source": "activity",
-      "url": ""
     },
     {
       "id": "activity:wuwa:1",
