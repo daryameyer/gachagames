@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-20T21:45:15.768Z",
+  "updatedAt": "2026-12-21T05:53:13.430Z",
   "games": {
     "genshin": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "wuwa": {
       "ok": true,
-      "count": 3,
+      "count": 1,
       "usedPrevious": false
     },
     "endfield": {
@@ -269,28 +269,6 @@
       "done": false,
       "source": "official",
       "url": "https://endfield.gryphline.com/ru-ru#calendar"
-    },
-    {
-      "id": "activity:wuwa:1",
-      "game": "wuwa",
-      "title": "Wuthering Waves Event",
-      "desc": "",
-      "start": "2026-11-12T11:00:00.000Z",
-      "end": "2026-12-21T03:59:59.000Z",
-      "done": false,
-      "source": "activity",
-      "url": ""
-    },
-    {
-      "id": "activity:wuwa:8",
-      "game": "wuwa",
-      "title": "Chord Cleansing",
-      "desc": "Complete Tacet Discord challenges and spend Crystal Waveplates to receive double rewards.",
-      "start": "2026-12-14T04:00:00.000Z",
-      "end": "2026-12-21T03:59:59.000Z",
-      "done": false,
-      "source": "activity",
-      "url": ""
     },
     {
       "id": "activity:wuwa:0",
