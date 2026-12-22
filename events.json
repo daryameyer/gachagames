@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-22T00:47:37.858Z",
+  "updatedAt": "2026-12-22T14:19:42.655Z",
   "games": {
     "genshin": {
       "ok": true,
@@ -18,9 +18,9 @@
       "usedPrevious": false
     },
     "wuwa": {
-      "ok": false,
-      "count": 1,
-      "usedPrevious": true
+      "ok": true,
+      "count": 5,
+      "usedPrevious": false
     },
     "endfield": {
       "ok": false,
@@ -271,17 +271,6 @@
       "url": "https://endfield.gryphline.com/ru-ru#calendar"
     },
     {
-      "id": "activity:wuwa:0",
-      "game": "wuwa",
-      "title": "Wuthering Waves Event",
-      "desc": "",
-      "start": "2026-11-12T11:00:00.000Z",
-      "end": "2026-12-21T11:59:59.000Z",
-      "done": false,
-      "source": "activity",
-      "url": ""
-    },
-    {
       "id": "calendar:hsr:289",
       "game": "hsr",
       "title": "Царство странности",
@@ -425,6 +414,28 @@
       "url": ""
     },
     {
+      "id": "activity:wuwa:5",
+      "game": "wuwa",
+      "title": "Wuthering Waves Event",
+      "desc": "",
+      "start": "2026-12-31T04:00:00.000Z",
+      "end": "2027-01-14T03:59:59.000Z",
+      "done": false,
+      "source": "activity",
+      "url": ""
+    },
+    {
+      "id": "activity:wuwa:6",
+      "game": "wuwa",
+      "title": "Bountiful Crescendo",
+      "desc": "Complete Simulated Realm and Tacet Field challenges and spend Crystal Waveplates to receive double rewards.",
+      "start": "2027-01-07T04:00:00.000Z",
+      "end": "2027-01-14T03:59:59.000Z",
+      "done": false,
+      "source": "activity",
+      "url": ""
+    },
+    {
       "id": "calendar:genshin:479",
       "game": "genshin",
       "title": "В пламени горна: Битва умов",
@@ -433,6 +444,39 @@
       "end": "2027-01-26T23:00:00.000Z",
       "done": false,
       "source": "calendar",
+      "url": ""
+    },
+    {
+      "id": "activity:wuwa:3",
+      "game": "wuwa",
+      "title": "Wuthering Waves Event",
+      "desc": "",
+      "start": "2026-12-22T11:00:00.000Z",
+      "end": "2027-02-01T03:59:59.000Z",
+      "done": false,
+      "source": "activity",
+      "url": ""
+    },
+    {
+      "id": "activity:wuwa:10",
+      "game": "wuwa",
+      "title": "Chord Cleansing",
+      "desc": "Complete Tacet Discord challenges and spend Crystal Waveplates to receive double rewards.",
+      "start": "2027-01-25T04:00:00.000Z",
+      "end": "2027-02-01T03:59:59.000Z",
+      "done": false,
+      "source": "activity",
+      "url": ""
+    },
+    {
+      "id": "activity:wuwa:0",
+      "game": "wuwa",
+      "title": "Wuthering Waves Event",
+      "desc": "",
+      "start": "2026-12-22T11:00:00.000Z",
+      "end": "2027-02-01T11:59:59.000Z",
+      "done": false,
+      "source": "activity",
       "url": ""
     }
   ]
