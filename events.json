@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-27T13:36:44.308Z",
+  "updatedAt": "2026-12-27T22:27:08.846Z",
   "games": {
     "genshin": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "usedPrevious": false
     },
     "hsr": {
@@ -269,17 +269,6 @@
       "done": false,
       "source": "official",
       "url": "https://endfield.gryphline.com/ru-ru#calendar"
-    },
-    {
-      "id": "calendar:genshin:477",
-      "game": "genshin",
-      "title": "Исследование расхождений",
-      "desc": "Вернувшись в Фонтейн, вы встречаете двух старых знакомых из мира кино. Они изучают необычайно полезные принципы распознавания преступников...",
-      "start": "2026-12-18T02:00:00.000Z",
-      "end": "2026-12-27T19:59:59.000Z",
-      "done": false,
-      "source": "calendar",
-      "url": ""
     },
     {
       "id": "calendar:zzz:5000175",
